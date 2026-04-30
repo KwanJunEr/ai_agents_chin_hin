@@ -1,0 +1,90 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =====================
+# Virtual Environment
+# =====================
+venv/
+env/
+ENV/
+.env/
+.venv/
+
+# =====================
+# Environment variables
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# FastAPI / Uvicorn
+# =====================
+*.log
+uvicorn.log
+
+# =====================
+# Testing / Coverage
+# =====================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# =====================
+# MyPy / type checkers
+# =====================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# =====================
+# PyCharm / VSCode
+# =====================
+.idea/
+.vscode/
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Jupyter Notebook
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Docker (optional)
+# =====================
+docker-compose.override.yml
